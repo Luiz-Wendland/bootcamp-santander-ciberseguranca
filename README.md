@@ -1,6 +1,6 @@
 # Bootcamp Santander Cibersegurança do Zero à Prática
 
-Reuni aqui os três desafios de projeto do bootcamp Santander, na DIO.
+Reuni aqui os três desafios de projeto do bootcamp Santander, na DIO. São exercícios de aprendizagem em ambientes controlados, com foco em autenticação, análise defensiva e evidências de segurança. Cada pasta contém sua própria documentação, procedimentos e limitações.
 
 | Desafio | Projeto |
 | --- | --- |
